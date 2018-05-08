@@ -30,6 +30,7 @@
         <https://kingsley.idehen.net/public_home/kidehen/profile.ttl#i>,
         <https://kidehen5.solid.openlinksw.com:8444/profile/card#me>,
         <https://kidehen6.solid.openlinksw.com:8443/profile/card#me>,
+        <https://kidehen7.solid.openlinksw.com:8444/profile/card#me>,
         <http://id.myopenlink.net/DAV/home/smalinin/YouID/Sergey_Malinin_Fb/profile.ttl#identity>,
         <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/software-agent.ttl#i>,
         <http://csarven.ca/#i>;
