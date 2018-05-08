@@ -26,7 +26,7 @@
         <https://www.w3.org/People/Berners-Lee/card#i>,
         <https://melvincarvalho.com/#me>,
         <https://ruben.verborgh.org/profile/#me>,
-        <https://ruben-just-works.solid.community/profile/card#me>
+        <https://ruben-just-works.solid.community/profile/card#me>,
         <https://kingsley.idehen.net/public_home/kidehen/profile.ttl#i>,
         <https://kidehen5.solid.openlinksw.com:8444/profile/card#me>,
         <https://kidehen6.solid.openlinksw.com:8443/profile/card#me>,
