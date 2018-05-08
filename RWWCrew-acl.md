@@ -5,7 +5,7 @@
 # The owner has all permissions
 <#owner>
     a acl:Authorization;
-    acl:agent <https://ruben.verborgh.org/profile/#me>;   # PUT YOUR OWN WEBID HERE!!!
+    acl:agent <../profile/card#me>;   # PUT YOUR OWN WEBID HERE
     acl:accessTo <./>;
     acl:defaultForNew <./>;
     acl:mode acl:Read, acl:Write, acl:Control.
