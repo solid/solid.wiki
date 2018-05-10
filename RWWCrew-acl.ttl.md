@@ -28,6 +28,7 @@
         <https://www.w3.org/People/Berners-Lee/card#i>,
         # Melvin Carvalho
         <https://melvincarvalho.com/#me>,
+        <https://melvin.solid.live/#me>,
         # Ruben Verborgh
         <https://ruben.verborgh.org/profile/#me>,
         <https://ruben-just-works.solid.community/profile/card#me>,
